@@ -1,0 +1,29 @@
+Command line:
+   or_gate_tbw_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  57112
+
+Fri Sep 19 22:48:56 2025
+
+
+ Elaboration Time: 0.04 sec
+
+ Current Memory Usage: 215.261 Meg
+
+ Total Signals          : 6
+ Total Nets             : 3
+ Total Signal Drivers   : 3
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 2
+ Total Traceable Variables  : 8
+ Total Scalar Nets and Variables : 363
+Total Line Count : 14
+
+ Total Simulation Time: 0.08 sec
+
+ Current Memory Usage: 292.86 Meg
+
+Fri Sep 19 23:02:09 2025
+

@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "/home/ise/Xilinx_or_gate/or_gate_tbw_isim_beh.exe" -prj "/home/ise/Xilinx_or_gate/or_gate_tbw_beh.prj" "work.or_gate_tbw" 
